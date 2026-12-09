@@ -19,7 +19,7 @@ Small apps we built for ourselves first. MIT licensed, no account, nothing goes 
 | App | What it does | Runs on | Licence |
 |---|---|---|---|
 | [Calendar Desk](https://github.com/manlybeachlabs/calendar-desk) | Google Calendar in its own window, every account, the next meeting in the menu bar | macOS, Windows, Linux | MIT · v0.3.1 |
-| [Colima Desk](https://github.com/manlybeachlabs/colima-desk) | Colima as a native Mac app: machines, containers, Compose projects and pods | macOS 26+, Apple silicon | MIT · v0.2.3 |
+| [Colima Desk](https://colima-desk.github.io) ([source](https://github.com/manlybeachlabs/colima-desk)) | Colima as a native Mac app: machines, containers, Compose projects and pods | macOS 26+, Apple silicon | MIT · v0.2.3 |
 
 ## Also from the lab
 
